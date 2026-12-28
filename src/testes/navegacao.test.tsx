@@ -1,3 +1,4 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { act, fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
 
 import { i18n } from '@/shared/i18n/i18n';
@@ -7,8 +8,11 @@ const abrir = (initialUrl: string) => renderRouter('./app', { initialUrl });
 
 describe('entrada, temas e sumário', () => {
   beforeEach(async () => {
+    await AsyncStorage.clear();
     await i18n.changeLanguage('pt-BR');
-    act(() => usePreferenciaDeTema.setState({ escolhida: null }));
+    act(() => {
+      usePreferenciaDeTema.setState({ escolhida: null });
+    });
   });
 
   it('a entrada convida, mostra as histórias e o que vem em breve', async () => {
@@ -61,8 +65,11 @@ describe('entrada, temas e sumário', () => {
 
 describe('cabeçalho', () => {
   beforeEach(async () => {
+    await AsyncStorage.clear();
     await i18n.changeLanguage('pt-BR');
-    act(() => usePreferenciaDeTema.setState({ escolhida: null }));
+    act(() => {
+      usePreferenciaDeTema.setState({ escolhida: null });
+    });
   });
 
   it('troca o idioma', async () => {

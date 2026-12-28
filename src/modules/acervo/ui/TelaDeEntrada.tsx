@@ -23,9 +23,13 @@ const PERGUNTAS = [
 const PASSOS = ['reconhece', 'entende', 'pergunta'] as const;
 const HISTORIAS_POR_TEMA = 3;
 
-function Titulo({ children }: { children: string }) {
+function Titulo({ children, centralizado }: { children: string; centralizado?: boolean }) {
   return (
-    <Text role="heading" aria-level={2} className="font-livro-forte text-2xl text-tinta">
+    <Text
+      role="heading"
+      aria-level={2}
+      className={`font-livro-forte text-2xl text-tinta ${centralizado ? 'text-center' : ''}`}
+    >
       {children}
     </Text>
   );
@@ -218,7 +222,7 @@ export function TelaDeEntrada() {
           </Text>
 
           <View className="items-center gap-3 border-t border-linha pt-8">
-            <Titulo>{t('entrada.suaHistoria')}</Titulo>
+            <Titulo centralizado>{t('entrada.suaHistoria')}</Titulo>
             <Text className="text-center font-texto text-[15px] text-apagado">
               {t('entrada.contarEmBreve')}
             </Text>

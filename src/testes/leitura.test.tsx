@@ -90,7 +90,9 @@ describe('página de leitura', () => {
       titulo: 'Outra',
       tema: 'dinheiro' as const,
     };
-    act(() => useMarcadores.setState({ marcadores: [marcador] }));
+    act(() => {
+      useMarcadores.setState({ marcadores: [marcador] });
+    });
     await abrirLeitura(DIVIDA);
     fireEvent.press(pagina());
     fireEvent.press(screen.getByText('Salvos (1)'));

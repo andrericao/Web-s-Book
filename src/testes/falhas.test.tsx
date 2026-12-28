@@ -1,19 +1,19 @@
-import { act, fireEvent, renderRouter, screen } from 'expo-router/testing-library';
+import { fireEvent, renderRouter, screen } from 'expo-router/testing-library';
 
 import type { AcervoRepository } from '@/modules/acervo/domain/acervo';
-import { criarAcervoSimulado } from '@/modules/acervo/infrastructure/acervoSimulado';
-import { ErroDaApi } from '@/shared/http/ErroDaApi';
+import { criarAcervoSimulado as mockSimulado } from '@/modules/acervo/infrastructure/acervoSimulado';
+import { ErroDaApi as MockErro } from '@/shared/http/ErroDaApi';
 import { i18n } from '@/shared/i18n/i18n';
 
 const mockAcervo: { falhando: boolean } = { falhando: true };
 
 jest.mock('@/composicao', () => ({
   criarAcervo: (): AcervoRepository => {
-    const simulado = criarAcervoSimulado();
+    const simulado = mockSimulado();
     const talvez =
       <A extends unknown[], R>(f: (...a: A) => Promise<R>) =>
       async (...a: A) => {
-        if (mockAcervo.falhando) throw new ErroDaApi('REQUISICAO_RECUSADA', 418);
+        if (mockAcervo.falhando) throw new MockErro('REQUISICAO_RECUSADA', 418);
         return f(...a);
       };
     return {
@@ -38,7 +38,7 @@ describe('quando a API falha', () => {
     renderRouter('./app', { initialUrl });
     const tentar = await screen.findByText('Tentar de novo');
     mockAcervo.falhando = false;
-    act(() => void fireEvent.press(tentar));
+    fireEvent.press(tentar);
     expect(await screen.findByText(texto)).toBeOnTheScreen();
   });
 
@@ -46,7 +46,7 @@ describe('quando a API falha', () => {
     renderRouter('./app', { initialUrl: '/ler/e0000000-0000-4000-8000-000000000001' });
     const tentar = await screen.findByText('Tentar de novo');
     mockAcervo.falhando = false;
-    act(() => void fireEvent.press(tentar));
+    fireEvent.press(tentar);
     expect(await screen.findByTestId('area-do-texto')).toBeOnTheScreen();
   });
 });
