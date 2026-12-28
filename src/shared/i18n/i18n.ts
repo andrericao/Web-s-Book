@@ -21,6 +21,12 @@ void i18n.use(initReactI18next).init({
   initAsync: false,
 });
 
+if (typeof document !== 'undefined') {
+  const avisarNavegador = (idioma: string) => (document.documentElement.lang = idioma);
+  avisarNavegador(i18n.language);
+  i18n.on('languageChanged', avisarNavegador);
+}
+
 export function idiomaAtual(): Idioma {
   return IDIOMAS.find((i) => i === i18n.language) ?? IDIOMA_PADRAO;
 }

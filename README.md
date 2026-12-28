@@ -10,7 +10,8 @@ Requer Node 22.
 ```sh
 npm ci
 cp .env.example .env    # EXPO_PUBLIC_API_URL=http://localhost:8080/v1 (no celular, o IP do computador)
-npm run web             # ou: npm start, e abrir no celular com o Expo Go
+npm run web             # sem EXPO_PUBLIC_API_URL, usa as histórias de exemplo, sem rede
+                        # ou: npm start, e abrir no celular com o Expo Go
 ```
 
 ## Testar
