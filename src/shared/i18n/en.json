@@ -1,0 +1,136 @@
+{
+  "app": {
+    "lema": "Online mentoring from people who have been through it.",
+    "credito": "Based on Web's Book"
+  },
+  "comum": {
+    "carregando": "Loading",
+    "falha": "I could not load this right now.",
+    "tentar": "Try again",
+    "voltar": "Back",
+    "emBreve": "Coming soon"
+  },
+  "idiomas": {
+    "pt-BR": "Português",
+    "en": "English",
+    "es": "Español"
+  },
+  "cabecalho": {
+    "idioma": "Language",
+    "usarClaro": "Use light theme",
+    "usarEscuro": "Use dark theme",
+    "menu": "Menu",
+    "fechar": "Close menu"
+  },
+  "menu": {
+    "livro": "Book",
+    "mentoria": "Mentoring",
+    "escrever": "Write",
+    "revisar": "Review",
+    "entrar": "Sign in"
+  },
+  "temas": {
+    "dinheiro": "Money",
+    "carreira": "Career",
+    "familia": "Family",
+    "relacionamentos": "Relationships",
+    "saude-emocional": "Emotional health",
+    "estudos": "Studies"
+  },
+  "entrada": {
+    "convite": "You don't have to figure it all out alone.",
+    "promessa": "Someone has lived what you are living and can tell you what worked.",
+    "irParaOLivro": "Go to the book",
+    "gratis": "Free to read",
+    "qualConversa": "Which of these conversations is yours?",
+    "proximos": "Next chapters",
+    "comoFunciona": "How the conversation works",
+    "caminhao": "One line on a bumper sticker can change lives.",
+    "suaHistoria": "Your story could be someone's way forward.",
+    "contarEmBreve": "Soon you will be able to tell yours here.",
+    "rodape": "Mentors do not replace professionals"
+  },
+  "perguntas": {
+    "sociedade": {
+      "pergunta": "You partnered with the wrong person. Now what?",
+      "frase": "Friendship opens the door, a contract holds up the house.",
+      "ajuda": "See how others got out of a bad partnership and what they would agree on first.",
+      "acao": "Show me how they got out"
+    },
+    "salario": {
+      "pergunta": "If your salary were cut in half tomorrow, what would you cut first?",
+      "frase": "Cut the panic first, then the spending.",
+      "ajuda": "People who lived it tell what they cut first and what they should have kept.",
+      "acao": "Show me how they managed"
+    },
+    "despedida": {
+      "pergunta": "If someone you love had a few months to live, how would you be there?",
+      "frase": "Being there needs no speech.",
+      "ajuda": "You do not have to go through this alone. In Brazil, CVV answers for free at 188, and the care team can point to palliative care."
+    }
+  },
+  "passos": {
+    "reconhece": {
+      "titulo": "You see yourself",
+      "texto": "Pick the situation closest to yours."
+    },
+    "entende": {
+      "titulo": "You understand",
+      "texto": "Read or listen, at your own pace."
+    },
+    "pergunta": {
+      "titulo": "You ask",
+      "texto": "Talk in public with someone who has lived it. Coming soon."
+    }
+  },
+  "livro": {
+    "temas": "Book themes",
+    "sumarioDe": "{{tema}}: contents",
+    "semHistorias": "No stories yet.",
+    "historias_one": "{{count}} story",
+    "historias_other": "{{count}} stories"
+  },
+  "leitura": {
+    "secoes": {
+      "ensinamentos": "What it taught",
+      "licao": "The lesson"
+    },
+    "sumario": "Contents",
+    "ouvir": "Listen",
+    "parar": "Stop",
+    "salvos": "Saved",
+    "marcar": "Mark",
+    "marcada": "Marked",
+    "marcarPagina": "Mark page",
+    "desmarcarPagina": "Unmark page",
+    "paginasMarcadas": "Marked pages",
+    "nenhumaMarcada": "No marked pages.",
+    "mostrarMenus": "Show menus",
+    "esconderMenus": "Hide menus",
+    "voltarPagina": "Go back one page",
+    "avancarPagina": "Go forward one page",
+    "paginaAnterior": "Previous page",
+    "proximaPagina": "Next page",
+    "irParaPagina": "Go to page",
+    "paginaDe": "Page {{pagina}} of {{total}}",
+    "fonte": "Font",
+    "tema": "Theme",
+    "diminuir": "Smaller text",
+    "aumentar": "Larger text",
+    "linhasFolgadas": "Lines: loose",
+    "linhasJuntas": "Lines: tight",
+    "semVoz": "This device did not allow reading aloud.",
+    "naoEncontrada": "I could not find this story."
+  },
+  "fontes": {
+    "livro": "Book",
+    "simples": "Simple",
+    "legivel": "High legibility",
+    "espacada": "Spaced"
+  },
+  "aparencias": {
+    "claro": "Light",
+    "sepia": "Sepia",
+    "escuro": "Dark"
+  }
+}
