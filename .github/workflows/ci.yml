@@ -22,3 +22,5 @@ jobs:
       - run: npm run test:ci
       - run: npm run doctor
       - run: npm run build:web
+      - name: A web não abre se sobrar import.meta no pacote
+        run: "! grep -rl 'import\\.meta' dist/_expo/static/js/web"
