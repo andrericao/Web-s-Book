@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Web's Book",
+    "slug": "websbook",
+    "scheme": "websbook",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": ["expo-router", "expo-localization", "expo-font", "expo-splash-screen"],
+    "experiments": { "typedRoutes": true }
+  }
+}
