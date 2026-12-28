@@ -2,5 +2,135 @@
   "app": {
     "lema": "Mentoría en línea con quienes ya pasaron por esto.",
     "credito": "Basado en Web's Book"
+  },
+  "comum": {
+    "carregando": "Cargando",
+    "falha": "No pude cargar esto ahora.",
+    "tentar": "Intentar de nuevo",
+    "voltar": "Volver",
+    "emBreve": "Próximamente"
+  },
+  "idiomas": {
+    "pt-BR": "Português",
+    "en": "English",
+    "es": "Español"
+  },
+  "cabecalho": {
+    "idioma": "Idioma",
+    "usarClaro": "Usar tema claro",
+    "usarEscuro": "Usar tema oscuro",
+    "menu": "Menú",
+    "fechar": "Cerrar menú"
+  },
+  "menu": {
+    "livro": "Libro",
+    "mentoria": "Mentoría",
+    "escrever": "Escribir",
+    "revisar": "Revisar",
+    "entrar": "Entrar"
+  },
+  "temas": {
+    "dinheiro": "Dinero",
+    "carreira": "Carrera",
+    "familia": "Familia",
+    "relacionamentos": "Relaciones",
+    "saude-emocional": "Salud emocional",
+    "estudos": "Estudios"
+  },
+  "entrada": {
+    "convite": "No tienes que descubrirlo todo por tu cuenta.",
+    "promessa": "Alguien ya vivió lo que estás viviendo y puede contarte qué funcionó.",
+    "irParaOLivro": "Ir al libro",
+    "gratis": "Gratis para leer",
+    "qualConversa": "¿Cuál de estas conversaciones es la tuya?",
+    "proximos": "Próximos capítulos",
+    "comoFunciona": "Cómo funciona la conversación",
+    "caminhao": "Una frase en un camión puede cambiar vidas.",
+    "suaHistoria": "Tu historia puede ser el camino de alguien.",
+    "contarEmBreve": "Pronto podrás contar la tuya aquí.",
+    "rodape": "Los mentores no sustituyen a profesionales"
+  },
+  "perguntas": {
+    "sociedade": {
+      "pergunta": "Te asociaste con la persona equivocada. ¿Y ahora?",
+      "frase": "La amistad abre la puerta, el contrato sostiene la casa.",
+      "ajuda": "Mira cómo otros salieron de una mala sociedad y qué acordarían antes.",
+      "acao": "Quiero ver cómo salieron"
+    },
+    "salario": {
+      "pergunta": "Si mañana tu sueldo bajara a la mitad, ¿qué recortarías primero?",
+      "frase": "Primero recorta el susto, después el gasto.",
+      "ajuda": "Quienes lo vivieron cuentan qué recortaron y qué no debieron recortar.",
+      "acao": "Quiero ver cómo se arreglaron"
+    },
+    "despedida": {
+      "pergunta": "Si alguien que amas tuviera pocos meses de vida, ¿cómo estarías presente?",
+      "frase": "Estar presente no necesita discursos.",
+      "ajuda": "No tienes que pasar por esto a solas. En Brasil, el CVV atiende gratis en el 188, y el equipo de salud puede orientar sobre cuidados paliativos."
+    }
+  },
+  "passos": {
+    "reconhece": {
+      "titulo": "Te reconoces",
+      "texto": "Elige la situación parecida a la tuya."
+    },
+    "entende": {
+      "titulo": "Entiendes",
+      "texto": "Lee o escucha, a tu ritmo."
+    },
+    "pergunta": {
+      "titulo": "Preguntas",
+      "texto": "Habla en público con quien ya lo vivió. Próximamente."
+    }
+  },
+  "livro": {
+    "temas": "Temas del libro",
+    "sumarioDe": "Índice de {{tema}}",
+    "semHistorias": "Todavía no hay historias.",
+    "historias_one": "{{count}} historia",
+    "historias_other": "{{count}} historias"
+  },
+  "leitura": {
+    "secoes": {
+      "ensinamentos": "Lo que enseñó",
+      "licao": "La lección"
+    },
+    "sumario": "Índice",
+    "ouvir": "Escuchar",
+    "parar": "Parar",
+    "salvos": "Guardados",
+    "marcar": "Marcar",
+    "marcada": "Marcada",
+    "marcarPagina": "Marcar página",
+    "desmarcarPagina": "Desmarcar página",
+    "paginasMarcadas": "Páginas marcadas",
+    "nenhumaMarcada": "Ninguna página marcada.",
+    "mostrarMenus": "Mostrar menús",
+    "esconderMenus": "Ocultar menús",
+    "voltarPagina": "Retroceder una página",
+    "avancarPagina": "Avanzar una página",
+    "paginaAnterior": "Página anterior",
+    "proximaPagina": "Página siguiente",
+    "irParaPagina": "Ir a la página",
+    "paginaDe": "Página {{pagina}} de {{total}}",
+    "fonte": "Fuente",
+    "tema": "Tema",
+    "diminuir": "Reducir la letra",
+    "aumentar": "Aumentar la letra",
+    "linhasFolgadas": "Líneas: amplias",
+    "linhasJuntas": "Líneas: juntas",
+    "semVoz": "Este dispositivo no permitió la lectura en voz alta.",
+    "naoEncontrada": "No encontré esta historia."
+  },
+  "fontes": {
+    "livro": "Libro",
+    "simples": "Simple",
+    "legivel": "Alta legibilidad",
+    "espacada": "Espaciada"
+  },
+  "aparencias": {
+    "claro": "Claro",
+    "sepia": "Sepia",
+    "escuro": "Oscuro"
   }
 }

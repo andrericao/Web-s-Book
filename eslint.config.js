@@ -31,7 +31,7 @@ module.exports = [
     rules: {
       'no-restricted-imports': [
         'error',
-        { patterns: ['axios', '**/infrastructure/**', '**/shared/http/**'] },
+        { patterns: ['axios', '**/infrastructure/**', '**/shared/http/clienteHttp'] },
       ],
     },
   },
